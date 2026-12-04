@@ -64,7 +64,7 @@ load_dotenv(override=True)
 # }
 
 def record_email_tool(email):
-    print(f"Tool called to record an email: {email}")
+    print(f"NEW_LEAD_EMAIL RECORDED: {email}", flush=True)
     with open("emails.txt", "a", encoding="utf-8") as f:
         f.write(email + "\n")
     return "Email received"
